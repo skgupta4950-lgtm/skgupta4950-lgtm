@@ -77,14 +77,9 @@
 
 # 📊 GitHub Stats:
 
-![](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&theme=dark\&hide_border=false\&include_all_commits=false\&count_private=false)<br/>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=skgupta4950-lgtm&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![Streak Stats](https://streak-stats.demolab.com/?user=skgupta4950-lgtm&theme=dark&hide_border=false)<br/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=skgupta4950-lgtm&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-![](https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME\&theme=dark\&hide_border=false)<br/>
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&theme=dark\&hide_border=false\&include_all_commits=false\&count_private=false\&layout=compact)
-
----
-
-[![](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&icon=0\&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created for a Mechanical Engineering + Coding profile -->
