@@ -58,11 +58,11 @@
 
 ### 🏭 Manufacturing
 
-![Machining](https://img.shields.io/badge/Machining-607D8B?style=for-the-badge)
-![Welding](https://img.shields.io/badge/Welding-607D8B?style=for-the-badge)
-![Casting](https://img.shields.io/badge/Casting-607D8B?style=for-the-badge)
-![Metrology](https://img.shields.io/badge/Metrology-607D8B?style=for-the-badge)
-![CNC](https://img.shields.io/badge/CNC%20Fundamentals-607D8B?style=for-the-badge)
+![Machining](https://img.shields.io/badge/Machining-1F3A5F?style=for-the-badge&labelColor=0F172A)
+![Welding](https://img.shields.io/badge/Welding-7C2D12?style=for-the-badge&labelColor=0F172A)
+![Casting](https://img.shields.io/badge/Casting-374151?style=for-the-badge&labelColor=0F172A)
+![Metrology](https://img.shields.io/badge/Metrology-1E3A8A?style=for-the-badge&labelColor=0F172A)
+![CNC Fundamentals](https://img.shields.io/badge/CNC%20Fundamentals-0F766E?style=for-the-badge&labelColor=0F172A)
 
 # 📌 Featured Areas
 
