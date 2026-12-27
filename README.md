@@ -77,9 +77,8 @@
 
 # 📊 GitHub Stats:
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=skgupta4950-lgtm&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
 ![Streak Stats](https://streak-stats.demolab.com/?user=skgupta4950-lgtm&theme=dark&hide_border=false)<br/>
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=skgupta4950-lgtm&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 
 <!-- Proudly created for a Mechanical Engineering + Coding profile -->
